@@ -216,7 +216,7 @@ const CONFIG = {
   // Where form submissions are sent. Paste ONE endpoint URL.
   // Works with Formspree, Web3Forms, Netlify Forms, Basin, Getform,
   // or any provider that accepts a JSON POST.
-  SIGNUP_ENDPOINT: "",          // e.g. "https://formspree.io/f/xxxxxxx"
+  SIGNUP_ENDPOINT: "https://formspree.io/f/xvkanndz",   // Formspree "Quiz Africa Lens": keeps every reader's details
 
   // The WhatsApp number that receives opt-in messages, digits only,
   // including country code and no plus sign.
@@ -570,7 +570,8 @@ function revealResult(){
     quiz_profile: best,
     quiz_profile_name: p.name,
     quiz_answers: answerText,
-    subject: 'Your Africa Lens Quiz answers and profile: ' + p.name,
+    _subject: 'Africa Lens Quiz: ' + (name || email) + ' (' + p.name + ')',
+    language: LANG,
     source: 'Africa Lens Quiz'
   };
 
@@ -631,7 +632,10 @@ function revealResult(){
       method: 'POST',
       headers: {'Content-Type':'application/json', 'Accept':'application/json'},
       body: JSON.stringify(payload)
-    }).then(function(res){ if (!res.ok) throw new Error('Signup endpoint ' + res.status); }));
+    }).then(function(res){ if (!res.ok) throw new Error('Signup endpoint ' + res.status); })
+      /* A record-keeping copy: if it fails, the reader still gets their result
+         (their email decides success), so they never resend and get two emails. */
+      .catch(function(err){ console.warn('Quiz: the Formspree copy was not saved.', err); }));
   }
 
   /* MailerLite sends the email itself. In MailerLite, create the text fields
