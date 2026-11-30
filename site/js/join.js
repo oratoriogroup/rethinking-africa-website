@@ -24,13 +24,21 @@
       var action = form.getAttribute("data-action") || "";
       if (!/^https:\/\//.test(action)) { status.textContent = CLOSED[lang] || CLOSED.en; return; }
       var data = new FormData(form);
-      // The WhatsApp number (with its country code) goes into MailerLite's Phone field.
+      // The WhatsApp number is joined to its country code.
       var num = (data.get("fields[whatsapp]") || "").trim();
       if (num) data.set("fields[phone]", (data.get("fields[whatsapp_code]") || "") + " " + num.replace(/^0/, ""));
       data.delete("fields[whatsapp]");
       data.delete("fields[whatsapp_code]");
       data.append("fields[language]", lang);
-      try { fetch(action, { method: "POST", body: data, mode: "no-cors" }).catch(function () {}); } catch (err) {}
+      if (/formspree\.io/.test(action)) {
+        // Formspree: plain field names, a source tag, and a JSON reply.
+        var out = new FormData();
+        data.forEach(function (v, k) { out.append(k.replace(/^fields\[(.*)\]$/, "$1"), v); });
+        out.append("source", "Homepage join form");
+        try { fetch(action, { method: "POST", body: out, headers: { Accept: "application/json" } }).catch(function () {}); } catch (err) {}
+      } else {
+        try { fetch(action, { method: "POST", body: data, mode: "no-cors" }).catch(function () {}); } catch (err) {}
+      }
       form.hidden = true;
       if (welcome) { welcome.hidden = false; welcome.setAttribute("tabindex", "-1"); welcome.focus(); }
     });
