@@ -329,5 +329,6 @@
   "ui.mailP5": "\"Ba don mu ƙawata abin da ya wuce ba, sai don mu tambayi abin da Afirka za ta iya dawo da shi, ta sake tunani a kai, ta inganta shi, ta kuma ci gaba da shi.\"",
   "ui.mailSign": "\"Dakta Damola\"",
   "ui.mailTagline": "\"Mu dawo da basira. Mu sake duba labarin. Mu gina gaba.\"",
-  "ui.mailPS": "\"P.S. Duk abin da bai shiga cikin imel ba yana kan tashar. A can ne ake gudanar da bincike a gaban jama’a:\""
+  "ui.mailPS": "\"P.S. Duk abin da bai shiga cikin imel ba yana kan tashar. A can ne ake gudanar da bincike a gaban jama’a:\"",
+  "quiz.consent": ">Idan ka ci gaba, ka amince ka karɓi imel ɗin Kwanaki 7 na Sake Tunani da labarai lokaci-lokaci daga Dakta Damola. Za ka iya cire sunanka a kowane lokaci. <a href=\"policies.html\">Karanta manufarmu ta sirri</a>.</p>"
 }

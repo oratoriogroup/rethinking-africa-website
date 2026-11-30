@@ -333,7 +333,8 @@
     "ui.mailP5": "\"Not to romanticise the past, but to ask what Africa can recover, rethink, improve and carry forward.\"",
     "ui.mailSign": "\"Dr Damola\"",
     "ui.mailTagline": "\"Recover the intelligence. Rethink the story. Build the future.\"",
-    "ui.mailPS": "\"P.S. Everything that will not fit in an email goes on the channel. That is where the research is made in public:\""
+    "ui.mailPS": "\"P.S. Everything that will not fit in an email goes on the channel. That is where the research is made in public:\"",
+    "quiz.consent": ">By continuing, you agree to receive the 7 Days of Rethinking emails and occasional updates from Dr Damola. You can unsubscribe at any time. <a href=\"policies.html\">Read our privacy policy</a>.</p>"
   },
   "about.html": {
     "about.001": ">Meet Dr Damola</h2>",

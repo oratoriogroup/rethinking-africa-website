@@ -24,8 +24,10 @@
       var action = form.getAttribute("data-action") || "";
       if (!/^https:\/\//.test(action)) { status.textContent = CLOSED[lang] || CLOSED.en; return; }
       var data = new FormData(form);
+      // The WhatsApp number (with its country code) goes into MailerLite's Phone field.
       var num = (data.get("fields[whatsapp]") || "").trim();
-      if (num) data.set("fields[whatsapp]", (data.get("fields[whatsapp_code]") || "") + " " + num.replace(/^0/, ""));
+      if (num) data.set("fields[phone]", (data.get("fields[whatsapp_code]") || "") + " " + num.replace(/^0/, ""));
+      data.delete("fields[whatsapp]");
       data.delete("fields[whatsapp_code]");
       data.append("fields[language]", lang);
       try { fetch(action, { method: "POST", body: data, mode: "no-cors" }).catch(function () {}); } catch (err) {}

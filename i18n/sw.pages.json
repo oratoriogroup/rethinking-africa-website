@@ -329,5 +329,6 @@
   "ui.mailP5": "\"Si kwa kuutukuza wakati uliopita, bali kuuliza ni nini Afrika inaweza kurejesha, kufikiria upya, kuboresha na kuendeleza.\"",
   "ui.mailSign": "\"Dkt. Damola\"",
   "ui.mailTagline": "\"Rejesha akili. Fikiria upya simulizi. Jenga mustakabali.\"",
-  "ui.mailPS": "\"P.S. Kila kisichotosha katika barua pepe kinawekwa kwenye chaneli. Huko ndiko utafiti unafanywa hadharani:\""
+  "ui.mailPS": "\"P.S. Kila kisichotosha katika barua pepe kinawekwa kwenye chaneli. Huko ndiko utafiti unafanywa hadharani:\"",
+  "quiz.consent": ">Kwa kuendelea, unakubali kupokea barua pepe za Siku 7 za Kufikiria Upya na taarifa za mara kwa mara kutoka kwa Dkt. Damola. Unaweza kujiondoa wakati wowote. <a href=\"policies.html\">Soma sera yetu ya faragha</a>.</p>"
 }

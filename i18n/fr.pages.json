@@ -329,5 +329,6 @@
   "ui.mailP5": "\"Non pour idéaliser le passé, mais pour demander ce que l’Afrique peut retrouver, repenser, améliorer et porter plus loin.\"",
   "ui.mailSign": "\"Dr Damola\"",
   "ui.mailTagline": "\"Retrouver l’intelligence. Repenser le récit. Bâtir l’avenir.\"",
-  "ui.mailPS": "\"P.-S. Tout ce qui ne tient pas dans un e-mail va sur la chaîne. C’est là que la recherche se fait en public :\""
+  "ui.mailPS": "\"P.-S. Tout ce qui ne tient pas dans un e-mail va sur la chaîne. C’est là que la recherche se fait en public :\"",
+  "quiz.consent": ">En continuant, vous acceptez de recevoir les e-mails des 7 jours pour repenser l’Afrique et des nouvelles occasionnelles de Dr Damola. Vous pouvez vous désabonner à tout moment. <a href=\"policies.html\">Lire notre politique de confidentialité</a>.</p>"
 }

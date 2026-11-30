@@ -348,10 +348,9 @@
     <div class="wrap center">
       <h2>Jiunge na Waanzilishi 1,000</h2>
       <p class="intro">Kuwa miongoni mwa wanachama elfu moja wa kwanza wa vuguvugu la kurejesha akili na uhuru wa Kiafrika. Gundua mitazamo inayoweka Afrika katikati iliyojikita katika utafiti, tazama mazungumzo na wasomi na wataalamu, na upokee vipindi vipya, makala na mialiko ya matukio, ukianza na mfululizo wa bure wa <strong>Siku 7 za Kufikiria Upya</strong>.</p>
-      <!-- DEVELOPER: set data-action to the MailerLite embedded form URL (the same one as
-           MAILING_LIST_ACTION in quiz.html). Until then the form explains it is not open yet.
+      <!-- data-action: the MailerLite form "Join the community" (same as MAILING_LIST_ACTION in quiz.html).
            js/join.js posts it in the background and shows the welcome at once. -->
-      <form class="join-form" data-action="REPLACE_WITH_MAILING_LIST_ACTION" method="post">
+      <form class="join-form" data-action="https://assets.mailerlite.com/jsonp/2578375/forms/196063583259330220/subscribe" method="post">
         <div class="field"><label for="s-name">Jina la kwanza</label><input id="s-name" name="fields[name]" type="text" autocomplete="given-name" required></div>
         <div class="field"><label for="s-email">Barua pepe</label><input id="s-email" name="fields[email]" type="email" autocomplete="email" required></div>
         <div class="field"><label for="s-wa">Namba ya WhatsApp (si lazima)</label>
@@ -511,6 +510,6 @@
 <script src="../js/nav.js?v=4" defer></script>
 <script src="../js/carousel.js?v=2" defer></script>
 <script src="../js/compare.js?v=1" defer></script>
-<script src="../js/join.js?v=2" defer></script>
+<script src="../js/join.js?v=3" defer></script>
 </body>
 </html>

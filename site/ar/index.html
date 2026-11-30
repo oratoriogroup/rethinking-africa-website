@@ -349,10 +349,9 @@
     <div class="wrap center">
       <h2>انضم إلى الألف المؤسّسين</h2>
       <p class="intro">كن من أول ألف عضو في حركة لاستعادة الذكاء الأفريقي والاستقلالية الأفريقية. اكتشف وجهات نظر تتمحور حول أفريقيا وتقوم على البحث، وشاهد حوارات مع باحثين وممارسين، واحصل على الحلقات والمقالات ودعوات الفعاليات الجديدة، بدءًا بسلسلة <strong>7 أيام لإعادة التفكير</strong> المجانية.</p>
-      <!-- DEVELOPER: set data-action to the MailerLite embedded form URL (the same one as
-           MAILING_LIST_ACTION in quiz.html). Until then the form explains it is not open yet.
+      <!-- data-action: the MailerLite form "Join the community" (same as MAILING_LIST_ACTION in quiz.html).
            js/join.js posts it in the background and shows the welcome at once. -->
-      <form class="join-form" data-action="REPLACE_WITH_MAILING_LIST_ACTION" method="post">
+      <form class="join-form" data-action="https://assets.mailerlite.com/jsonp/2578375/forms/196063583259330220/subscribe" method="post">
         <div class="field"><label for="s-name">الاسم الأول</label><input id="s-name" name="fields[name]" type="text" autocomplete="given-name" required></div>
         <div class="field"><label for="s-email">البريد الإلكتروني</label><input id="s-email" name="fields[email]" type="email" autocomplete="email" required></div>
         <div class="field"><label for="s-wa">رقم واتساب (اختياري)</label>
@@ -512,6 +511,6 @@
 <script src="../js/nav.js?v=4" defer></script>
 <script src="../js/carousel.js?v=2" defer></script>
 <script src="../js/compare.js?v=1" defer></script>
-<script src="../js/join.js?v=2" defer></script>
+<script src="../js/join.js?v=3" defer></script>
 </body>
 </html>
