@@ -2,7 +2,7 @@
 
 Translation of content/seven-days-emails.md (approved English, 2026-11-29).
 Profile names, sign-off and tagline match the Arabic quiz on the website.
-DRAFT: to be checked by a fluent Arabic reader before sending.
+Reviewed 2026-11-30 (no fluent reader available; checked and corrected by Claude). A native reader's check is still welcome.
 Arabic has no capital letters, so the Title Case choice does not apply.
 In MailerLite, set these emails to right-to-left (text direction RTL, right-aligned).
 
@@ -199,15 +199,15 @@ Button labels for this language:
 
 أجد هذا النمط في كل مكان.
 
-كثيرًا ما يُعترف بعمل أفريقيا أسهل مما يُعترف بتأليفها.
+كثيرًا ما يكون الاعتراف بعمل أفريقيا أسهل من الاعتراف بإسهامها الفكري.
 
 نُمدح على الإنتاج.
 
-ويُوثق بنا أقلّ في التنظير.
+ولا يُوثق بنا بالقدر نفسه حين نُنظّر.
 
-نُعجَب بثقافتنا.
+يُعجب الآخرون بثقافتنا.
 
-ونُقبل أقلّ بوصفنا منتجين للمعرفة.
+ولا نُقبل بالقدر نفسه بوصفنا منتجين للمعرفة.
 
 وأحيانًا نعيد نحن أنفسنا إنتاج هذا التراتب.
 
@@ -279,7 +279,7 @@ Button labels for this language:
 
 والثاني يُغلق القضية بهدوء.
 
-الحكايات مهمّة لأن الناس ينتهون إلى السكن في الحكايات التي تُروى عنهم مرارًا.
+الحكايات مهمّة لأن الناس ينتهي بهم الأمر إلى العيش داخل الحكايات التي تُروى عنهم مرارًا.
 
 قضى أبي حياته وهو يُضحك النيجيريين على أنفسهم.
 
@@ -420,7 +420,7 @@ Button labels for this language:
 
 لهذا لا أريد لملفّك في Africa Lens أن يصبح مجرّد تصنيفٍ آخر للشخصية.
 
-ليصبح مهمّة.
+فليصبح مهمّة.
 
 إن كنت «مُستعيد المعرفة»، فما الذي يختفي من حولك وينبغي توثيقه؟
 إن كنت «بانِي الجسور»، فأيّ عالمين يحتاجان إلى أن يلتقيا؟

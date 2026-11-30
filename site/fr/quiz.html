@@ -94,7 +94,7 @@
         <p class="qtext mb-2">Il n’y a pas de mauvaise réponse ici.</p>
         <p class="mb-5">Cela prend environ quatre-vingt-dix secondes. Vous apprendrez sept choses qu’on ne vous a probablement jamais enseignées.</p>
         <button class="btn btn-solid" onclick="startQuiz()">Commencer</button>
-        <p class="note mt-4">Gratuit. Sans paiement, jamais.</p>
+        <p class="note mt-4">Gratuit. Aucun paiement, jamais.</p>
       </div>
 
       <div id="q-card" class="qcard q-stage hidden">
@@ -120,7 +120,7 @@
       <div id="q-gate" class="qcard hidden">
         <p class="qnum center">Votre profil est prêt</p>
         <p class="qtext center">Où devons-nous l’envoyer ?</p>
-        <p class="mb-5 center">Nous vous enverrons par e-mail vos réponses et votre profil complet. Vous recevrez aussi un court guide gratuit, <em>Sept choses que l’Afrique a appris à oublier</em>.</p>
+        <p class="mb-5 center">Nous vous enverrons par e-mail vos réponses et votre profil complet. Vous recevrez aussi un court guide gratuit, <em>Sept choses qu’on a appris à l’Afrique à oublier</em>.</p>
 
         <div class="field"><label for="g-name">Votre nom</label><input id="g-name" type="text" autocomplete="name"></div>
         <div class="field"><label for="g-email">Adresse e-mail (obligatoire)</label><input id="g-email" type="email" required autocomplete="email" placeholder="you@gmail.com"></div>
@@ -133,7 +133,7 @@
           <button class="btn btn-solid" id="g-btn" onclick="revealResult()">M’envoyer mon profil</button>
         </div>
         <p class="note center mt-4">En continuant, vous confirmez avoir 18 ans ou plus et acceptez de recevoir les e-mails des 7 jours pour repenser l’Afrique et des nouvelles occasionnelles de Dr Damola. Vous pouvez vous désabonner à tout moment. <a href="policies.html#privacy">Lire notre politique de confidentialité</a>.</p>
-        <p class="note mt-3 center">Nous ne partagerons jamais vos informations. Vous pouvez partir à tout moment.</p>
+        <p class="note mt-3 center">Nous ne partagerons jamais vos informations. Vous pouvez vous désabonner à tout moment.</p>
       </div>
 
       <div id="q-result" class="qcard hidden result">
@@ -256,7 +256,7 @@ const UI = {
   /* Wording of the results email. The EmailJS template has no fixed text of its
      own: every sentence below is sent with the email, so it arrives in the
      reader's language. */
-  mailSubject:   "Votre profil Africa Lens est à l’intérieur",
+  mailSubject:   "Découvrez votre profil Africa Lens",
   mailGreeting:  "Bonjour {name},",
   mailThanks:    "Votre profil Africa Lens : {profile}.",
   mailLead:      "Quoi que votre résultat dise de vous, voici l’essentiel :",
@@ -316,7 +316,7 @@ const QUESTIONS = [
 },
 {
  q:"Votre éducation vous a-t-elle rapproché de votre communauté, ou vous en a-t-elle éloigné ?",
- opts:[["Beaucoup éloigné",{KR:2}],["Un peu des deux",{BB:2}],["Rapproché. J’ai eu de la chance",{SR:1,KR:1}],["J’ai été scolarisé loin de chez moi",{BB:1,FM:1}]],
+ opts:[["Très éloigné",{KR:2}],["Un peu des deux",{BB:2}],["Rapproché. J’ai eu de la chance",{SR:1,KR:1}],["J’ai été scolarisé loin de chez moi",{BB:1,FM:1}]],
  pic:'school',
  text:"Avant l’école coloniale, la plupart des enfants africains apprenaient un métier, un artisanat ou un ensemble de savoirs auprès des gens qui les entouraient. Agriculture, tissage, construction, soins, commerce. L’apprentissage se faisait au sein de la communauté et y restait.",
  why:"Les écoles coloniales avaient un but déclaré : former des commis et des messagers au service d’une administration, pas des bâtisseurs, des inventeurs ou des propriétaires. Les enfants apprenaient dans une langue étrangère, sur des lieux étrangers, et étaient punis s’ils parlaient la leur. À l’indépendance, les drapeaux ont changé. Dans beaucoup de pays, les programmes, non. Si l’école vous a fait sentir que votre foyer n’avait rien à vous apprendre, c’était le système qui fonctionnait, pas vous qui échouiez."
@@ -347,7 +347,7 @@ const QUESTIONS = [
  opts:[["En Afrique",{SR:1,KR:1}],["Hors d’Afrique",{BB:2}],["Entre les deux",{BB:2,FM:1}],["Je m’apprête à partir",{BB:1,ST:1}]],
  pic:'money',
  text:"L’argent que les Africains de l’étranger envoient chez eux chaque année dépasse désormais toute l’aide extérieure que reçoit le continent. Il arrive sans conditions, sans consultants et sans formulaires. Il paie les frais de scolarité, construit des maisons, enterre des parents et lance des entreprises.",
- why:"Rien n’a arrêté celui-ci, et c’est bien le point. C’est la preuve la plus claire que les Africains financent déjà l’Afrique. Ce qui manque, ce n’est ni l’argent ni la volonté. Ce sont les institutions qui transformeraient des millions de petits gestes privés en écoles, en usines et en entreprises qui survivent à ceux qui les ont financées."
+ why:"Rien n’a arrêté celui-ci, et c’est justement là l’essentiel. C’est la preuve la plus claire que les Africains financent déjà l’Afrique. Ce qui manque, ce n’est ni l’argent ni la volonté. Ce sont les institutions qui transformeraient des millions de petits gestes privés en écoles, en usines et en entreprises qui survivent à ceux qui les ont financées."
 },
 {
  q:"Complétez cette phrase. L’avenir de l’Afrique sera surtout construit en...",

@@ -118,26 +118,26 @@
       </div>
 
       <div id="q-gate" class="qcard hidden">
-        <p class="qnum center">Sifa yako iko tayari</p>
+        <p class="qnum center">Wasifu wako uko tayari</p>
         <p class="qtext center">Tuitume wapi?</p>
-        <p class="mb-5 center">Tutakutumia kwa barua pepe majibu yako na sifa yako kamili. Pia utapata mwongozo mfupi wa bure, <em>Mambo Saba Ambayo Afrika Ilifundishwa Kusahau</em>.</p>
+        <p class="mb-5 center">Tutakutumia kwa barua pepe majibu yako na wasifu wako kamili. Pia utapata mwongozo mfupi wa bure, <em>Mambo Saba Ambayo Afrika Ilifundishwa Kusahau</em>.</p>
 
         <div class="field"><label for="g-name">Jina lako</label><input id="g-name" type="text" autocomplete="name"></div>
         <div class="field"><label for="g-email">Barua pepe (lazima)</label><input id="g-email" type="email" required autocomplete="email" placeholder="you@gmail.com"></div>
         <div class="field"><label for="g-wa">Namba ya WhatsApp (si lazima)</label><input id="g-wa" type="tel" autocomplete="tel" placeholder="+234 800 000 0000"></div>
         <div class="field"><label for="g-country">Nchi</label><input id="g-country" type="text" autocomplete="country-name"></div>
 
-        <p class="note mb-4" id="g-hint">Sifa yako itaonekana hapa mara tu itakapotumwa kwenye barua pepe yako.</p>
+        <p class="note mb-4" id="g-hint">Wasifu wako utaonekana hapa mara tu utakapotumwa kwenye barua pepe yako.</p>
 
         <div class="center">
-          <button class="btn btn-solid" id="g-btn" onclick="revealResult()">Nitumie sifa yangu kwa barua pepe</button>
+          <button class="btn btn-solid" id="g-btn" onclick="revealResult()">Nitumie wasifu wangu kwa barua pepe</button>
         </div>
         <p class="note center mt-4">Kwa kuendelea, unathibitisha kuwa una umri wa miaka 18 au zaidi na unakubali kupokea barua pepe za Siku 7 za Kufikiria Upya na taarifa za mara kwa mara kutoka kwa Dkt. Damola. Unaweza kujiondoa wakati wowote. <a href="policies.html#privacy">Soma sera yetu ya faragha</a>.</p>
         <p class="note mt-3 center">Hatutashiriki taarifa zako kamwe. Unaweza kuondoka wakati wowote.</p>
       </div>
 
       <div id="q-result" class="qcard hidden result">
-        <p class="qnum">Sifa yako ya mjenzi wa mustakabali wa Afrika</p>
+        <p class="qnum">Wasifu wako wa mjenzi wa mustakabali wa Afrika</p>
         <span class="rarity" id="r-rarity"></span>
         <p class="profile-name" id="r-name"></p>
         <p id="r-desc"></p>
@@ -242,23 +242,23 @@ const LANG = document.documentElement.lang || "en";
 const UI = {
   questionOf:  "Swali {n} kati ya {total}",
   yourAnswer:  "Jibu lako:",
-  seeProfile:  "Ona sifa yangu",
+  seeProfile:  "Ona wasifu wangu",
   next:        "Endelea",
-  badEmail:    "Tafadhali weka barua pepe sahihi ili tukutumie majibu yako na sifa yako.",
-  sendBtn:     "Nitumie sifa yangu kwa barua pepe",
+  badEmail:    "Tafadhali weka barua pepe sahihi ili tukutumie majibu yako na wasifu wako.",
+  sendBtn:     "Nitumie wasifu wangu kwa barua pepe",
   sendingBtn:  "Inatuma kwenye barua pepe yako...",
-  sending:     "Tunatuma majibu yako na sifa yako kwa {email}. Itachukua sekunde chache.",
-  failed:      "Hatukuweza kutuma sifa yako sasa hivi. Tafadhali angalia mtandao wako na ujaribu tena. Tatizo likiendelea, wasiliana nasi kupitia ukurasa wa Mawasiliano.",
+  sending:     "Tunatuma majibu yako na wasifu wako kwa {email}. Itachukua sekunde chache.",
+  failed:      "Hatukuweza kutuma wasifu wako sasa hivi. Tafadhali angalia mtandao wako na ujaribu tena. Tatizo likiendelea, wasiliana nasi kupitia ukurasa wa Mawasiliano.",
   friend:      "rafiki",
-  waMessage:   "Habari Dkt. Damola. Nimemaliza Jaribio la Africa Lens. Sifa yangu ni {profile}. Tafadhali nitumie mwongozo wangu.",
-  delivered:   "Majibu yako na sifa yako yametumwa kwa {email}. Kama huioni barua pepe, angalia folda ya Promotions au Spam.",
+  waMessage:   "Habari Dkt. Damola. Nimemaliza Jaribio la Africa Lens. Wasifu wangu ni {profile}. Tafadhali nitumie mwongozo wangu.",
+  delivered:   "Majibu yako na wasifu wako yametumwa kwa {email}. Kama huioni barua pepe, angalia folda ya Promotions au Spam.",
 
   /* Wording of the results email. The EmailJS template has no fixed text of its
      own: every sentence below is sent with the email, so it arrives in the
      reader's language. */
-  mailSubject:   "Sifa yako ya Africa Lens iko ndani",
+  mailSubject:   "Huu hapa wasifu wako wa Africa Lens",
   mailGreeting:  "Habari {name},",
-  mailThanks:    "Sifa yako ya Africa Lens ni {profile}.",
+  mailThanks:    "Wasifu wako wa Africa Lens ni {profile}.",
   mailLead:      "Chochote ambacho matokeo yako yalisema kukuhusu, hiki ndicho muhimu zaidi:",
   mailHead:      "Afrika haikosi akili.",
   mailP1:        "Chungu cha udongo kinachopoza maji bila umeme. Mifumo ya asili ya hisabati na maarifa. Miji mikubwa ya Kiafrika iliyojengwa ili idumu. Miswada ya Timbuktu inayohifadhi tiba, elimu ya nyota, sheria na falsafa.",
@@ -269,7 +269,7 @@ const UI = {
   mailSign:      "Dkt. Damola",
   mailTagline:   "Rejesha akili. Fikiria upya simulizi. Jenga mustakabali.",
   mailPS:        "P.S. Kila kisichotosha katika barua pepe kinawekwa kwenye chaneli. Huko ndiko utafiti unafanywa hadharani:",
-  mailProfile:   "Sifa yako ya mjenzi wa mustakabali wa Afrika",
+  mailProfile:   "Wasifu wako wa mjenzi wa mustakabali wa Afrika",
   mailQuestion:  "Swali moja la kubeba pamoja nawe:",
   mailAnswers:   "Majibu yako",
   mailChannel:   "Vipindi vipya hutoka mara kwa mara kwenye chaneli. Kujisajili ndiyo njia ya kuvipata.",
@@ -316,9 +316,9 @@ const QUESTIONS = [
 },
 {
  q:"Je, elimu yako ilikuleta karibu zaidi na jamii yako, au ilikupeleka mbali zaidi nayo?",
- opts:[["Mbali zaidi sana",{KR:2}],["Kidogo kwa vyote viwili",{BB:2}],["Karibu zaidi. Nilikuwa na bahati",{SR:1,KR:1}],["Nilisoma mbali na nyumbani",{BB:1,FM:1}]],
+ opts:[["Mbali sana",{KR:2}],["Kidogo kwa vyote viwili",{BB:2}],["Karibu zaidi. Nilikuwa na bahati",{SR:1,KR:1}],["Nilisoma mbali na nyumbani",{BB:1,FM:1}]],
  pic:'school',
- text:"Kabla ya shule za kikoloni, watoto wengi wa Kiafrika walijifunza biashara, ufundi au kundi la maarifa kutoka kwa watu waliowazunguka. Kilimo, ufumaji, ujenzi, uponyaji, biashara. Kujifunza kulifanyika ndani ya jamii na kulibaki humo.",
+ text:"Kabla ya shule za kikoloni, watoto wengi wa Kiafrika walijifunza kazi, ufundi au kundi la maarifa kutoka kwa watu waliowazunguka. Kilimo, ufumaji, ujenzi, uponyaji, biashara. Kujifunza kulifanyika ndani ya jamii na kulibaki humo.",
  why:"Shule za kikoloni zilijengwa kwa lengo lililotajwa wazi: kuzalisha makarani na matarishi wa kuitumikia serikali, si wajenzi, wavumbuzi au wamiliki. Watoto walifundishwa kwa lugha ya kigeni, kuhusu maeneo ya kigeni, na waliadhibiwa kwa kuzungumza lugha zao. Uhuru ulipokuja, bendera zilibadilika. Katika nchi nyingi, mitaala haikubadilika. Kama shule ilikufanya uhisi kwamba nyumbani hakuna cha kukufundisha, huo ulikuwa mpango ukifanya kazi, si wewe ukishindwa."
 },
 {
@@ -353,7 +353,7 @@ const QUESTIONS = [
  q:"Kamilisha sentensi hii. Mustakabali wa Afrika utajengwa hasa kwa...",
  opts:[["Kurejesha kilichokatizwa",{KR:2}],["Kurekebisha mifumo tunayoishi ndani yake",{SR:2}],["Kubadilisha hadithi tunazojisimulia",{ST:2}],["Kujenga kile ambacho hakijawahi kuwepo",{FM:2}]],
  pic:'sun',
- text:"Tazama mfumo katika kila ulichosoma hivi punde. Hakuna kilichoshindwa. Hakuna kilichokanushwa. Kila kimoja kilikatizwa: kilivamiwa, kilinyimwa fedha, kilipewa jina jipya, kilidhihakiwa au kilizikwa. Na katika kila hali, maarifa yenyewe yalinusurika, ndani ya chungu, ndani ya kumbukumbu, ndani ya ukuta, ndani ya sanduku lililofichwa.",
+ text:"Tazama mtindo katika kila ulichosoma hivi punde. Hakuna kilichoshindwa. Hakuna kilichokanushwa. Kila kimoja kilikatizwa: kilivamiwa, kilinyimwa fedha, kilipewa jina jipya, kilidhihakiwa au kilizikwa. Na katika kila hali, maarifa yenyewe yalinusurika, ndani ya chungu, ndani ya kumbukumbu, ndani ya ukuta, ndani ya sanduku lililofichwa.",
  why:"Hiyo ndiyo hoja nzima ya jukwaa hili. Afrika haikosi akili. Akili yake haikuwahi kutambuliwa, kulindwa, kufadhiliwa wala kurithishwa ipasavyo. Hilo si janga unalorithi. Ni kazi ambayo haijakamilika, na kazi ambayo haijakamilika inaweza kuendelezwa na yeyote anayeamua kuichukua."
 }
 ];

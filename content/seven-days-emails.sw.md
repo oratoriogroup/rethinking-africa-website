@@ -2,7 +2,7 @@
 
 Translation of content/seven-days-emails.md (approved English, 2026-11-29).
 Profile names, sign-off and tagline match the Swahili quiz on the website.
-DRAFT: to be checked by a fluent Swahili reader before sending.
+Reviewed 2026-11-30 (no fluent reader available; checked and corrected by Claude). A native reader's check is still welcome.
 
 Button labels for this language:
 - {Watch youtube} → "Tazama kwenye YouTube"
@@ -31,7 +31,7 @@ Wengi wetu tulijifunza Afrika kwa njia hii.
 
 Kupitia kilichojumuishwa na kilichoachwa. Kupitia lugha iliyoonekana ya wasomi na ile tuliyorekebishwa hadi ikaondolewa ndani yetu. Kupitia maarifa ya nani yaliitwa sayansi na ya nani yaliitwa ushirikina. Kupitia picha ya nani iliyoonekana kando ya neno "mtaalamu".
 
-Hiyo ndiyo maana ninaposema baadhi ya lenzi zetu tulizirithi kabla hatujazichagua.
+Hiyo ndiyo maana yangu ninaposema baadhi ya lenzi zetu tulizirithi kabla hatujazichagua.
 
 Lakini lenzi si gereza.
 
@@ -79,9 +79,9 @@ Mbali na mateso ambayo wazazi wetu walivumilia.
 
 Lakini mahali fulani njiani, mbali pia kukawa suala la kijiografia.
 
-Mtoto wa mkulima aliyefanikiwa aliacha kilimo.
-Binti wa mfanyabiashara aliacha soko.
-Mwana wa fundi aliacha karakana.
+Mtoto wa mkulima aliyefanikiwa alipaswa kuacha kilimo.
+Binti wa mfanyabiashara alipaswa kuacha soko.
+Mwana wa fundi alipaswa kuacha karakana.
 
 Na wakati mwingine elimu ilionekana imefanikiwa hasa pale ilipotufundisha kuondoka kutoka kwenye ulimwengu wa uzalishaji uliotulea.
 
@@ -163,7 +163,7 @@ Hapo ndipo urejeshaji unakuwa utafiti.
 
 Swali la leo:
 
-Ni desturi gani kutoka utamaduni wako ambayo hujawahi kusimama kuiuliza: ni maarifa gani huenda yamo ndani ya hili?
+Ni desturi gani kutoka utamaduni wako ambayo hujawahi kusimama kuiuliza: ni maarifa gani huenda yamo ndani yake?
 
 Nijibu uniambie.
 
@@ -185,7 +185,7 @@ Habari {$name},
 
 Fikiria uchachushaji.
 
-Mwanamke wa Kiafrika anayesindika mbegu za néré (locust beans) huenda akaelezwa tu kuwa anaandaa chakula cha jadi.
+Mwanamke wa Kiafrika anayesindika mbegu za néré (dawadawa) huenda akaelezwa tu kuwa anaandaa chakula cha jadi.
 
 Weka uchachushaji wa vijidudu katika mazingira ya maabara, rekodi viumbe vinavyohusika, sanifisha mchakato, fungasha matokeo, na ghafla tunazungumza lugha ya bioteknolojia na sayansi ya chakula.
 
@@ -193,7 +193,7 @@ Sisemi kwamba vitu hivi viwili ni sawa.
 
 Si sawa.
 
-Ninachosema ni kwamba kimoja kinatambuliwa kwa urahisi kama maarifa, ilhali kingine kinaweza kubaki kisichoonekana kiakili hadi taasisi rasmi zikitafsiri.
+Ninachosema ni kwamba kimoja kinatambuliwa kwa urahisi kama maarifa, ilhali kingine kinaweza kubaki kisichoonekana kiakili hadi taasisi rasmi zitakapokitafsiri.
 
 Ninaona mtindo huu kila mahali.
 
@@ -247,9 +247,9 @@ Habari {$name},
 
 "Hakuna kinachofanya kazi katika nchi hii."
 
-Umewahi kusikia.
+Umewahi kuisikia.
 
-Huenda umewahi kusema.
+Huenda umewahi kuisema.
 
 Hata mimi nimesema maneno ya aina hiyo.
 
@@ -352,7 +352,7 @@ Swali si kama tunapaswa kuhifadhi kila kitu kwa sababu tu mababu zetu walikifany
 
 Wala si kutupilia mbali kila kitu kwa sababu tu usasa umefika.
 
-Ninaita njia mbadala urithi wa kuchambua.
+Njia mbadala ninaiita urithi wa kiuhakiki.
 
 Uurejeshe.
 Uuhoji.
@@ -363,7 +363,7 @@ Uudhibiti pale inapohitajika.
 Uuunganishe na sayansi na teknolojia ya kisasa.
 Na uache kile kisichostahili kuendelea kuwepo.
 
-Huko si kurudi nyuma.
+Hiyo si kurudi nyuma.
 
 Hivyo ndivyo ustaarabu unavyokua.
 
@@ -402,9 +402,9 @@ Chaguo la uongo kati ya urithi na usasa.
 
 Lakini Rethinking Africa haiwezi kuishia kwenye hoja bora zaidi.
 
-Afrika ina utambuzi wa matatizo wa kutosha na wenye kung'aa.
+Afrika ina uchambuzi mwingi wa kina wa matatizo yake.
 
-Swali ni nini kinatokea baada ya kuelewa tatizo.
+Swali ni: nini kinafuata baada ya kuelewa tatizo?
 
 Kote barani kuna maswali ambayo hayajakamilika.
 
@@ -416,7 +416,7 @@ Teknolojia zinazohitaji kurekebishwa kulingana na mazingira.
 Jamii ambazo suluhisho zao bado hazijakutana na watafiti.
 Watafiti ambao mawazo yao bado hayajakutana na jamii.
 
-Ndiyo maana sitaki sifa yako ya Africa Lens iwe lebo nyingine tu ya haiba.
+Ndiyo maana sitaki wasifu wako wa Africa Lens uwe lebo nyingine tu ya haiba.
 
 Iwe jukumu.
 

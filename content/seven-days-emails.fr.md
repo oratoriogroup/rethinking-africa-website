@@ -2,7 +2,7 @@
 
 Translation of content/seven-days-emails.md (approved English, 2026-11-29).
 Profile names, sign-off and tagline match the French quiz on the website.
-DRAFT: to be checked by a fluent French reader before sending.
+Reviewed 2026-11-30 (no fluent reader available; checked and corrected by Claude). A native reader's check is still welcome.
 Subjects use normal French capitalisation: English-style Title Case reads as an error in French.
 
 Button labels for this language:
@@ -46,7 +46,7 @@ Sept seconds regards sur l’Afrique.
 
 La question du jour :
 
-Qu’est-ce qu’on vous a appris à avoir honte, et qui, vous le soupçonnez aujourd’hui, contenait peut-être du savoir, de la valeur ou de l’intelligence ?
+De quoi vous a-t-on appris à avoir honte, alors que vous soupçonnez aujourd’hui que cela contenait peut-être du savoir, de la valeur ou de l’intelligence ?
 
 Répondez-moi. Je veux que cette plateforme écoute autant qu’elle parle.
 
@@ -61,7 +61,7 @@ Demain : et si l’éducation avait appris à certains d’entre nous à partir,
 
 ## JOUR 2
 
-Objet : Formés à partir
+Objet : Formés pour partir
 Aperçu : Et si l’éducation nous avait donné la mobilité, mais pas toujours la transformation ?
 
 Bonjour {$name},
@@ -88,7 +88,7 @@ Et parfois, l’éducation réussissait précisément lorsqu’elle nous éloign
 
 J’ai passé des années à aller et venir entre universités et institutions publiques, et cette contradiction me trouble.
 
-Nous savons former un jeune Africain à analyser des industries situées à des milliers de kilomètres, tandis que les possibilités économiques autour de la communauté où il a grandi restent invisibles à son intelligence.
+Nous savons former un jeune Africain à analyser des industries situées à des milliers de kilomètres, tandis que les possibilités économiques autour de la communauté où il a grandi restent intellectuellement invisibles.
 
 Je ne suis pas contre la mobilité.
 
@@ -110,7 +110,7 @@ Répondez-moi pour me le dire.
 
 Dr Damola
 
-Pour aller plus loin : Trained Away (Formés à partir) sur Rethinking Africa.
+Pour aller plus loin : Trained Away (Formés pour partir) sur Rethinking Africa.
 
 {Watch youtube}
 [www.rethinkingafrica.africa](https://www.rethinkingafrica.africa)
@@ -124,7 +124,7 @@ Aperçu : L’absence et l’interruption ne sont pas la même chose.
 
 Bonjour {$name},
 
-Prenez le simple pot en argile.
+Prenez un simple pot en argile.
 
 Versez-y de l’eau, et quelque chose de remarquable se produit.
 
@@ -164,7 +164,7 @@ C’est là que la redécouverte devient recherche.
 
 La question du jour :
 
-Quelle pratique de votre culture ne vous êtes-vous jamais arrêté pour interroger ainsi : quel savoir pourrait-il y avoir là-dedans ?
+Devant quelle pratique de votre culture ne vous êtes-vous jamais arrêté pour vous demander : quel savoir pourrait-elle contenir ?
 
 Répondez-moi pour me le dire.
 
@@ -288,7 +288,7 @@ Il y a un rire qui nous expose pour que nous puissions changer.
 
 Et il y a un rire qui acquiesce discrètement à l’idée que nous sommes incapables de changer.
 
-Ils peuvent sonner presque pareil.
+Les deux peuvent sembler presque identiques.
 
 La critique est donc nécessaire.
 
@@ -405,7 +405,7 @@ Mais Rethinking Africa ne peut pas s’arrêter à de meilleurs arguments.
 
 L’Afrique a assez de diagnostics brillants.
 
-La question est ce qui se passe une fois que nous avons compris le problème.
+La question est de savoir ce qui se passe une fois que nous avons compris le problème.
 
 À travers le continent, des questions restent inachevées.
 

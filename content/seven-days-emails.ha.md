@@ -2,7 +2,7 @@
 
 Translation of content/seven-days-emails.md (approved English, 2026-11-29).
 Profile names, sign-off and tagline match the Hausa quiz on the website.
-DRAFT: to be checked by a fluent Hausa reader before sending.
+Reviewed 2026-11-30 (no fluent reader available; checked and corrected by Claude). A native reader's check is still welcome.
 
 Button labels for this language:
 - {Watch youtube} → "Kalla a YouTube"
@@ -25,7 +25,7 @@ Malamin ya nuna littafin karatu.
 
 Ba tare da wani ya faɗa kai tsaye ba, yarinyar ta koyi wani darasi daban:
 
-Abin da ya fito daga mutanena ba ya da wani muhimmanci a nan.
+Abin da ya fito daga mutanena ba shi da wani muhimmanci a nan.
 
 Da yawa daga cikinmu haka muka koyi Afirka.
 
@@ -145,7 +145,7 @@ Amma akwai wani rukuni da ba mu cika magana a kansa ba:
 
 Ilimin da ba a taɓa ɗauka gaba yadda ya kamata ba.
 
-Ilimin da mamaya, sake tsarin mulkin mallaka, sauyin cibiyoyi, katsewar mika ilimi, rashin zuba jari a bincike, izgili, ko kuma sakaci kawai suka ɓata.
+Ilimin da mamaya, sake tsarin mulkin mallaka, sauyin cibiyoyi, katsewar miƙa ilimi, rashin zuba jari a bincike, izgili, ko kuma sakaci kawai suka ɓata.
 
 Wannan ya bambanta da cewa babu komai a wurin.
 
@@ -163,7 +163,7 @@ A nan ne dawo da ilimi ke zama bincike.
 
 Tambayar yau:
 
-Wace al'ada ce daga al'adunku da ba ka taɓa tsayawa ka tambaya ba: wane ilimi ne watakila ke cikin wannan?
+Wace al'ada ce daga al'adunka da ba ka taɓa tsayawa ka tambaya ba: wane ilimi ne watakila ke cikin wannan?
 
 Ka mayar da amsa ka faɗa min.
 
@@ -223,7 +223,7 @@ Sai dai ta nacewa cewa na Afirka bai kamata ya zama ƙasƙantacce kai tsaye ba.
 
 Tambayar yau:
 
-Yaushe ka ba wa wani abu daraja fiye da yadda ya kamata kawai saboda ya fito daga wajen Afirka?
+Yaushe ka fi ba wa wani abu daraja kawai saboda ya fito daga wajen Afirka?
 
 Ba laifi.
 
@@ -271,7 +271,7 @@ da kuma a ce:
 
 Ɗaya gano cuta ne.
 
-Ɗayan kuma asali ne.
+Ɗayan kuma hukunci ne a kan ko su wane ne mu.
 
 Ɗaya yana ba da damar shiga tsakani.
 
@@ -287,7 +287,7 @@ Akwai dariyar da ke tona mana asiri don mu canza.
 
 Akwai kuma dariyar da a hankali take amincewa da ra'ayin cewa ba za mu iya canzawa ba.
 
-Suna iya kusan yin sauti iri ɗaya.
+Kusan iri ɗaya suke ji a kunne.
 
 Don haka suka wajibi ce.
 
@@ -334,13 +334,13 @@ Na ƙi wannan zaɓi.
 
 Ka yi la'akari da Ifá.
 
-Tarin ilimin Ifá na Yarbawa an tsara shi ta wani tsari mai zurfi na siffofi, wanda ya ƙunshi odù 256 da ɗimbin ilimin da aka mika daga tsara zuwa tsara.
+Tarin ilimin Ifá na Yarbawa an tsara shi ta wani tsari mai zurfi na siffofi, wanda ya ƙunshi odù 256 da ɗimbin ilimin da aka miƙa daga tsara zuwa tsara.
 
 Ba sai na ce Ifá kwamfuta ba ce.
 
 Ba kwamfuta ba ce.
 
-Abin da ya fi muhimmanci shi ne, al'ummomin Afirka sun ƙirƙiri tsare-tsare masu sarƙaƙiya na rarrabewa, tunawa, fassara da mika ilimi.
+Abin da ya fi muhimmanci shi ne, al'ummomin Afirka sun ƙirƙiri tsare-tsare masu sarƙaƙiya na rarrabewa, tunawa, fassara da miƙa ilimi.
 
 Wannan ya kamata ya sa mu yi sha'awar sani.
 
@@ -422,7 +422,7 @@ Bari ya zama aikin da aka ɗora maka.
 
 Idan kai Mai Dawo da Ilimi ne, me ke ɓacewa a kewayenka wanda ya kamata a rubuta shi?
 Idan kai Mai Gina Gada ne, waɗanne duniyoyi biyu ne ya kamata su haɗu?
-Idan kai Mai Gyara Tsari ne, wane tsari mai lalacewa mutane suka koyi jure masa?
+Idan kai Mai Gyara Tsari ne, wane tsari ne da ya lalace da mutane suka saba da jurewa?
 Idan kai Mai Dawo da Labari ne, wane labari mai cutarwa za ka iya katsewa?
 Idan kai Mai Ƙirƙirar Makoma ne, me kake jiran izini kafin ka fara?
 
@@ -440,7 +440,7 @@ Ina so Rethinking Africa ta zama fiye da wurin da muke tattauna batun Afirka.
 
 Ina so ta zama wurin da 'yan Afirka da duk waɗanda suka sadaukar da kansu ga Afirka ke tunani daban, suke haɗa ilimi, suke dawo da ikon kansu, kuma suke fara abubuwa.
 
-Domin ba wai kawai a yi nazarin Afirka ba.
+Domin bai kamata a yi nazarin Afirka kawai ba.
 
 Dole Afirka ta yi magana.
 Dole Afirka ta yi tunani.
