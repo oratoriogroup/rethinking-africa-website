@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=29">
+<link rel="stylesheet" href="../css/style.css?v=30">
 <script src="../js/theme.js?v=3"></script>
 <!--i18n:alternates-->
 <link rel="alternate" hreflang="en" href="https://rethinkingafrica.africa/quiz.html">
@@ -132,7 +132,7 @@
         <div class="center">
           <button class="btn btn-solid" id="g-btn" onclick="revealResult()">M’envoyer mon profil</button>
         </div>
-        <p class="note center mt-4">En continuant, vous acceptez de recevoir les e-mails des 7 jours pour repenser l’Afrique et des nouvelles occasionnelles de Dr Damola. Vous pouvez vous désabonner à tout moment. <a href="policies.html">Lire notre politique de confidentialité</a>.</p>
+        <p class="note center mt-4">En continuant, vous confirmez avoir 18 ans ou plus et acceptez de recevoir les e-mails des 7 jours pour repenser l’Afrique et des nouvelles occasionnelles de Dr Damola. Vous pouvez vous désabonner à tout moment. <a href="policies.html#privacy">Lire notre politique de confidentialité</a>.</p>
         <p class="note mt-3 center">Nous ne partagerons jamais vos informations. Vous pouvez partir à tout moment.</p>
       </div>
 
@@ -229,7 +229,7 @@ const CONFIG = {
 
   // EmailJS: emails the reader their answers and profile straight away,
   // before the profile appears on screen. Free plan: 200 emails a month.
-  // All three values come from emailjs.com (see EMAIL-QUIZ-RESULTS-SETUP.md).
+  // All three values come from emailjs.com (see handoff/EMAIL-QUIZ-RESULTS-SETUP.md).
   EMAILJS_PUBLIC_KEY:  "4JtkVqohEBEOOKXVX",   // Account > General > Public Key
   EMAILJS_SERVICE_ID:  "service_h3w4sen",     // Email Services (Gmail)
   EMAILJS_TEMPLATE_ID: "template_ao9pisu"     // Email Templates: "Africa Lens Quiz results"

@@ -1565,3 +1565,21 @@ h3:has(>.card-ic){display:flex;align-items:center;gap:.75rem;margin-bottom:.6rem
   nav.main,header.site.nav-open nav.main{transition:none}
   .nav-panel,.nav-scrim,.lightbox[open]{animation:none!important}
 }
+
+/* 15e. Privacy policy (policies.html#privacy): long-form legal reading */
+.legal{max-width:68ch}
+.legal h2{margin-bottom:.35rem}
+.legal h3{font-size:var(--step-1);margin:2.4rem 0 .7rem}
+.legal ul{padding-inline-start:1.3rem;margin-top:.7rem}
+.legal li+li{margin-top:.45rem}
+.legal li::marker{color:var(--gold)}
+.legal ul+p,.legal dl+p{margin-top:1rem}
+.legal-rows{display:grid;gap:.7rem;margin-top:1rem}
+.legal-rows>div{padding:1rem 1.1rem;border:1px solid var(--border);border-radius:var(--r-sm);background:var(--surface)}
+.legal-rows dt{font-weight:700;color:var(--heading);margin-bottom:.35rem}
+.legal-rows dd{font-size:var(--fs-sm);color:var(--text-soft)}
+.legal-rows dd+dd{margin-top:.2rem}
+.legal-rows .k{font-weight:700;color:var(--text);margin-inline-end:.3rem}
+@media (min-width:720px){.legal-rows{grid-template-columns:1fr 1fr}}
+.join-form .consent{margin-top:.8rem;color:var(--text-soft)}
+.join-form .consent a{color:var(--heading)}
