@@ -1,7 +1,8 @@
 /* "Join the Founding 1,000" sign-up and pop-up panels (homepage).
  * Sign-up: the country code is joined to the WhatsApp number, the form is sent to the
- *   mailing list in the background, and the welcome message shows at once.
- *   Until the form's data-action holds the MailerLite URL, it says sign-ups open soon
+ *   record-keeping copy (data-action, Formspree) and the mailing list (data-list, Brevo)
+ *   in the background, and the welcome message shows at once.
+ *   Until the form's data-action holds a URL, it says sign-ups open soon
  *   (it never pretends to have saved anyone's details).
  * Pop-ups: a button with data-open="id" opens <dialog id="id">; × or the backdrop closes it. */
 (function () {
@@ -38,6 +39,18 @@
         try { fetch(action, { method: "POST", body: out, headers: { Accept: "application/json" } }).catch(function () {}); } catch (err) {}
       } else {
         try { fetch(action, { method: "POST", body: data, mode: "no-cors" }).catch(function () {}); } catch (err) {}
+      }
+      // Brevo mailing list (data-list): emails a confirmation link, then the 7-day series.
+      var list = form.getAttribute("data-list") || "";
+      if (/^https:\/\//.test(list)) {
+        var b = new URLSearchParams();
+        b.append("EMAIL", data.get("fields[email]") || "");
+        b.append("FIRSTNAME", data.get("fields[name]") || "");
+        b.append("LANGUAGE", lang);
+        b.append("email_address_check", "");
+        b.append("locale", "en");
+        b.append("html_type", "simple");
+        try { fetch(list, { method: "POST", body: b, mode: "no-cors" }).catch(function () {}); } catch (err) {}
       }
       form.hidden = true;
       if (welcome) { welcome.hidden = false; welcome.setAttribute("tabindex", "-1"); welcome.focus(); }

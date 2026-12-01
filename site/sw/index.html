@@ -349,9 +349,11 @@
       <h2>Jiunge na Waanzilishi 1,000</h2>
       <p class="intro">Kuwa miongoni mwa wanachama elfu moja wa kwanza wa vuguvugu la kurejesha akili na uhuru wa Kiafrika. Gundua mitazamo inayoweka Afrika katikati iliyojikita katika utafiti, tazama mazungumzo na wasomi na wataalamu, na upokee vipindi vipya, makala na mialiko ya matukio, ukianza na mfululizo wa bure wa <strong>Siku 7 za Kufikiria Upya</strong>.</p>
       <!-- data-action: Formspree "Africa Lens Quiz" form (same as SIGNUP_ENDPOINT in quiz.html), tagged
-           source = "Homepage join form". The MailerLite account was closed on 2026-11-30.
-           js/join.js posts it in the background and shows the welcome at once. -->
-      <form class="join-form" data-action="https://formspree.io/f/xvkanndz" method="post">
+           source = "Homepage join form": a record-keeping copy.
+           data-list: Brevo form "Website sign-up (homepage and quiz)" (same as MAILING_LIST_ACTION in
+           quiz.html): double opt-in, then the 7-day series.
+           js/join.js posts to both in the background and shows the welcome at once. -->
+      <form class="join-form" data-action="https://formspree.io/f/xvkanndz" data-list="https://56c49d55.sibforms.com/serve/MUIFAL9qu2XcBLOh1jdaqbenuFevX_JLct6HFSMBEVFFtAFwpDB0vujErKH8DfKPr7pn9rLxcLgwfFrVgiz8GJdTXbBXj6mwX-D92fnu0Hd7iAGlVWerihwjRo69BYN1w0_h1DgPJIpwbCWB0NPZyXVR-974h2LivQsQGCHKsRCzeM4SnSv_g-LGjq0F92HDDjVXPkGz5s4uFXS9Bw==" method="post">
         <div class="field"><label for="s-name">Jina la kwanza</label><input id="s-name" name="fields[name]" type="text" autocomplete="given-name" required></div>
         <div class="field"><label for="s-email">Barua pepe</label><input id="s-email" name="fields[email]" type="email" autocomplete="email" required></div>
         <div class="field"><label for="s-wa">Namba ya WhatsApp (si lazima)</label>
@@ -512,6 +514,6 @@
 <script src="../js/nav.js?v=4" defer></script>
 <script src="../js/carousel.js?v=2" defer></script>
 <script src="../js/compare.js?v=1" defer></script>
-<script src="../js/join.js?v=4" defer></script>
+<script src="../js/join.js?v=5" defer></script>
 </body>
 </html>

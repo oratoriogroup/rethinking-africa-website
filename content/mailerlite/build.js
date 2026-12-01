@@ -9,10 +9,14 @@ const fs = require("fs");
 const path = require("path");
 
 const lang = process.argv[2] || "en";
+// Second argument "brevo": Brevo's unsubscribe tag, output to content/brevo/<lang>/ plus subjects.json.
+const BREVO = process.argv[3] === "brevo";
+const UNSUB = BREVO ? "{{ unsubscribe }}" : "{$unsubscribe}";
 const ROOT = path.join(__dirname, "..");
 const src = path.join(ROOT, lang === "en" ? "seven-days-emails.md" : `seven-days-emails.${lang}.md`);
-const out = path.join(__dirname, lang);
+const out = BREVO ? path.join(ROOT, "brevo", lang) : path.join(__dirname, lang);
 fs.mkdirSync(out, { recursive: true });
+const meta = [];
 
 const SITE = "https://rethinking-africa-with-dr-damola.vercel.app"; // switch to https://rethinkingafrica.africa once the domain points at Vercel
 const CHANNEL = "https://www.youtube.com/@DrDamola.Africa?sub_confirmation=1";
@@ -117,7 +121,7 @@ ${html}
           <td style="padding:18px 24px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#6B6F80;text-align:center;">
             ${W.footer}<br>
             Rethinking Africa with Dr. Damola &middot; Plot 4, Block 30, Opeyemi Crescent, Magodo GRA 1, Lagos, Nigeria<br>
-            <a href="{$unsubscribe}" style="color:#6B6F80;text-decoration:underline;">${W.unsub}</a>
+            <a href="${UNSUB}" style="color:#6B6F80;text-decoration:underline;">${W.unsub}</a>
           </td>
         </tr>
       </table>
@@ -127,6 +131,10 @@ ${html}
 </body>
 </html>
 `;
-  fs.writeFileSync(path.join(out, `day-${n}.html`), doc, "utf8");
+  // Brevo: first name if known, otherwise just "Hello," (MailerLite's {$name} means nothing there).
+  const final = BREVO ? doc.replace(/ \{\$name\}/g, "{% if contact.FIRSTNAME %} {{ contact.FIRSTNAME }}{% endif %}") : doc;
+  fs.writeFileSync(path.join(out, `day-${n}.html`), final, "utf8");
+  meta.push({ day: n, subject, preview });
   console.log(`day ${n}: ${subject} | ${paras.length} paragraphs`);
 });
+if (BREVO) fs.writeFileSync(path.join(out, "subjects.json"), JSON.stringify(meta, null, 2) + "\n", "utf8");
