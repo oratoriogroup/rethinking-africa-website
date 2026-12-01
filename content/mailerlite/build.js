@@ -18,7 +18,7 @@ const out = BREVO ? path.join(ROOT, "brevo", lang) : path.join(__dirname, lang);
 fs.mkdirSync(out, { recursive: true });
 const meta = [];
 
-const SITE = "https://rethinking-africa-with-dr-damola.vercel.app"; // switch to https://rethinkingafrica.africa once the domain points at Vercel
+const SITE = "https://rethinkingafrica.africa";
 const CHANNEL = "https://www.youtube.com/@DrDamola.Africa?sub_confirmation=1";
 const TRAINED_AWAY = "https://www.youtube.com/watch?v=owr3DiASlmk";
 const RTL = lang === "ar";

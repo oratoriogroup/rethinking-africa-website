@@ -770,7 +770,7 @@
     "policies.047": ">Brevo</dt>",
     "policies.050": ">EmailJS</dt>",
     "policies.053": ">Formspree</dt>",
-    "policies.055": ">Vercel</dt>",
+    "policies.055": ">Cloudflare</dt>",
     "policies.058": ">Google (Gmail)</dt>",
     "policies.061": ">Google Fonts</dt>"
   },
