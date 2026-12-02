@@ -1179,6 +1179,8 @@ p.qs-line{margin-top:.15rem;font-size:var(--fs-sm);color:var(--text-soft)}
 @media (prefers-reduced-motion:reduce){.q-enter{animation:none}.opt,.opt:hover{transition:none;transform:none}}
 .qcard.result{text-align:center;background:var(--indigo);border-color:var(--indigo)}
 #q-result .qnum{color:var(--gold)}
+/* The result card is indigo in both themes, so its outline buttons need light text (beats the light-section rule). */
+#q-result .btn-ghost{color:var(--ivory)}
 .profile-name{font-family:var(--serif);font-size:2rem;color:var(--gold);line-height:1.15}
 .rarity{
   display:inline-block;margin-bottom:var(--s-4);padding:.35rem .8rem;
